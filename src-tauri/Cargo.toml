@@ -1,0 +1,24 @@
+﻿[package]
+name = \"aecdis-2000-clone\"
+version = \"0.1.0\"
+edition = \"2021\"
+
+[build-dependencies]
+tauri-build = { version = \"2\", features = [] }
+
+[dependencies]
+tauri = { version = \"2\", features = [\"macros\"] }
+serde = { version = \"1.0\", features = [\"derive\"] }
+serde_json = \"1.0\"
+tokio = { version = \"1.0\", features = [\"full\"] }
+tokio-serial = \"5.0\"
+anyhow = \"1.0\"
+thiserror = \"1.0\"
+chrono = { version = \"0.4\", features = [\"serde\"] }
+uuid = { version = \"1.0\", features = [\"serde\", \"v4\"] }
+nalgebra = \"0.32\"
+geo = \"0.7\"
+geo-types = \"0.7\"
+parking_lot = \"0.12\"
+dashmap = \"5.0\"
+tracing = \"0.1\"
